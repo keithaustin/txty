@@ -1,7 +1,6 @@
 # txty
+#### A terminal-based text editor
 
-## A terminal-based text editor
----
 Just a terminal-based text editor I am writing to teach myself Rust. Currently more of a text "viewer", and still very much a work in progress.
 
 To build:
